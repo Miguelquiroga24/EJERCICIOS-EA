@@ -4,6 +4,7 @@ import 'package:provider/provider.dart';
 
 import 'providers/authors_provider.dart';
 import 'providers/books_provider.dart';
+import 'providers/chat_provider.dart';
 import 'screens/author_detail_screen.dart';
 import 'screens/author_form_screen.dart';
 import 'screens/book_detail_screen.dart';
@@ -28,6 +29,7 @@ class MyApp extends StatelessWidget {
       providers: [
         ChangeNotifierProvider(create: (_) => BooksProvider()..loadBooks()),
         ChangeNotifierProvider(create: (_) => AuthorsProvider()..loadAuthors()),
+        ChangeNotifierProvider(create: (_) => ChatProvider()),
       ],
       // GetMaterialApp = MaterialApp de GetX. Añade las rutas con nombre (routing)
       child: GetMaterialApp(
