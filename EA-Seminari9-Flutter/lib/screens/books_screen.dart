@@ -85,6 +85,13 @@ class BooksScreen extends StatelessWidget {
                           ),
                         ],
                       ),
+                      const Spacer(),
+                      // Botón para abrir el chat
+                      IconButton(
+                        onPressed: () => Get.toNamed('/chat'),
+                        icon: const Icon(Icons.chat_bubble_outline, color: AppColors.primary),
+                        tooltip: 'Chat',
+                      ),
                       ElevatedButton.icon(
                         // Get.toNamed = router.push con el nombre de la ruta
                         onPressed: () => Get.toNamed('/books/new'),
